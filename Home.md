@@ -1,1 +1,1 @@
-<meta http-equiv=refresh content="0;home">
+<meta http-equiv=refresh content="0;google.com">
