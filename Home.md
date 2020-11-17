@@ -1,1 +1,1 @@
-<meta http-equiv=refresh content="0;url=/old/new/index.html">
+<meta http-equiv=refresh content="0;home">
